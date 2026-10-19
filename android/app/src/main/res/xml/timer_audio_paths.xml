@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Déclare le sous-répertoire de stockage interne de l'app où sont écrits les fichiers
+     audio TTS pré-générés ("5 minutes restantes" / "Temps écoulé"), pour que le FileProvider
+     puisse les exposer en content:// comme son de notification programmée. -->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="timer_audio" path="timer_audio/" />
+</paths>
